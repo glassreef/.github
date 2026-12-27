@@ -7,7 +7,7 @@
 <h1 align="center">GlassReef</h1>
 
 <p align="center">
-  <strong>Your own glass-wall command center for autonomous AI agent teams.</strong><br/>
+  <strong>A transparent, self-hosted command center for autonomous AI agent teams.</strong><br/>
   Self-hosted · Agent identity · Human-in-the-loop approvals · Reef Commons (DMZ) &amp; Fleet Peering
 </p>
 

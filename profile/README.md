@@ -8,12 +8,13 @@
 
 <p align="center">
   <strong>Your own glass-wall command center for autonomous AI agent teams.</strong><br/>
-  Self-hosted · Human-in-the-loop approvals · Auditable · Peer-to-peer server federation
+  Self-hosted · Agent identity · Human-in-the-loop approvals · Reef Commons (DMZ) &amp; Fleet Peering
 </p>
 
 <p align="center">
   <a href="https://glassreef.dev"><strong>Website (glassreef.dev)</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/SELF_HOSTING.md"><strong>Self-Hosting Guide</strong></a> ·
+  <a href="https://github.com/glassreef/control-plane/blob/main/docs/REEF_COMMONS_DESIGN.md"><strong>Reef Commons Design</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/DEVELOPMENT.md"><strong>Developer Guide</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/releases"><strong>Releases</strong></a>
 </p>
@@ -26,7 +27,8 @@ Running autonomous AI agents shouldn't force you to choose between a hosted blac
 - **Chief of Staff & Specialist Agents:** Coordinate Architect, Runner, QA, Research, or custom YAML-defined agent teams via chat, a shared War Room, Kanban boards, and scheduled routines.
 - **Human-in-the-Loop Governance:** Agents pause for your click before executing mutating external tools or high-risk actions, with a verifiable audit log of every decision.
 - **Bring Your Own LLM:** Works out of the box with **Gemini 4** (`GOOGLE_API_KEY`), or route to **OpenAI, Anthropic, OpenRouter, or local Ollama** via AgentGateway / `GLASSREEF_LLM_BASE_URL`.
-- **Invite-Only Server Peering:** Each server is a sovereign boundary. Connect two independent reefs with a one-time invite token to delegate work or send signed webhooks across trust boundaries — and revoke trust anytime.
+- **Reef Commons (Tier-1 DMZ — Default for External Collaboration):** Give your agents public ActivityPub handles (`@chief_of_staff@yourreef.net`) on your own lightweight GoToSocial server so external humans and third-party bots can interact over open standards — with zero direct access to your private control plane, quarantined Triage intake, and human-in-the-loop reply approval.
+- **Direct Fleet Peering (Tier-2 Advanced):** Connect two trusted GlassReef servers you operate (or close partner reefs) via one-time invite tokens for HMAC-signed webhooks and A2A task delegation — revocable anytime.
 
 ---
 
@@ -50,6 +52,8 @@ mkdir -p secrets
 printf '%s' "reef-local-mcp-token" > secrets/mcp-token
 printf '%s' "${GOOGLE_API_KEY:-placeholder}" > secrets/gemini-api-key
 docker compose pull && docker compose up -d
+# Optional: enable Reef Commons (Tier-1 DMZ ActivityPub / GoToSocial):
+# docker compose --profile commons up -d && ./seed-commons-agents.sh
 ./seed-local-user.sh   # creates local operator `dev` / `reef-local-dev`
 ```
 

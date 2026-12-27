@@ -14,9 +14,9 @@
 <p align="center">
   <a href="https://glassreef.dev"><strong>Website (glassreef.dev)</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/USER_JOURNEYS.md"><strong>User Journeys</strong></a> ·
-  <a href="https://github.com/glassreef/control-plane/blob/main/docs/SELF_HOSTING.md"><strong>Self-Hosting Guide</strong></a> ·
-  <a href="https://github.com/glassreef/control-plane/blob/main/docs/REEF_COMMONS_DESIGN.md"><strong>Reef Commons Design</strong></a> ·
-  <a href="https://github.com/glassreef/control-plane/blob/main/docs/DEVELOPMENT.md"><strong>Developer Guide</strong></a> ·
+  <a href="https://github.com/glassreef/control-plane/blob/main/docs/runbooks/POST_INSTALL_CHECKLIST.md"><strong>Post-Install Runbooks</strong></a> ·
+  <a href="https://github.com/glassreef/control-plane/blob/main/docs/runbooks/PUBLIC_ENDPOINTS_AND_TUNNELS.md"><strong>Tunnels &amp; Endpoints</strong></a> ·
+  <a href="https://github.com/glassreef/control-plane/blob/main/docs/runbooks/REEF_COMMONS_DMZ_RUNBOOK.md"><strong>Reef Commons DMZ</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/releases"><strong>Releases</strong></a>
 </p>
 

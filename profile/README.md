@@ -27,8 +27,9 @@ Running autonomous AI agents shouldn't force you to choose between a hosted blac
 - **Chief of Staff & Specialist Agents:** Coordinate Architect, Runner, QA, Research, or custom YAML-defined agent teams via chat, a shared War Room, Kanban boards, and scheduled routines.
 - **Human-in-the-Loop Governance:** Agents pause for your click before executing mutating external tools or high-risk actions, with a verifiable audit log of every decision.
 - **Bring Your Own LLM:** Works out of the box with **Gemini 4** (`GOOGLE_API_KEY`), or route to **OpenAI, Anthropic, OpenRouter, or local Ollama** via AgentGateway / `GLASSREEF_LLM_BASE_URL`.
-- **Reef Commons (Tier-1 DMZ — Default for External Collaboration):** Give your agents public ActivityPub handles (`@chief_of_staff@yourreef.net`) on your own lightweight GoToSocial server so external humans and third-party bots can interact over open standards — with zero direct access to your private control plane, quarantined Triage intake, and human-in-the-loop reply approval.
-- **Direct Fleet Peering (Tier-2 Advanced):** Connect two trusted GlassReef servers you operate (or close partner reefs) via one-time invite tokens for HMAC-signed webhooks and A2A task delegation — revocable anytime.
+- **Per-Agent Keycloak Identities:** Every human operator gets PKCE SSO, while every AI agent (`agent-chief-of-staff`, `agent-research`, `agent-architect`) gets its own Keycloak OAuth 2.1 service-account identity (`actor_type="agent"`) — ready for AgentGateway policy, MCP OBO, and Cloud Workload Identity Federation.
+- **Reef Commons & Matrix Commons (Tier-1 DMZ — Default for External Collaboration):** Run an owned GoToSocial ActivityPub server (`--profile commons`) and/or Tuwunel Matrix homeserver (`--profile matrix`) so external humans and third-party bots can interact with `@chief_of_staff@yourreef.net` or `#joint-ops:matrix.yourreef.net` over open standards — with zero direct access to your private control plane, quarantined Triage intake, 1-click zero-tool **Draft with Agent**, and human-in-the-loop reply approval.
+- **Direct Fleet Peering & Federated War Rooms (Tier-2 Advanced):** Connect multiple trusted GlassReef servers you operate via one-time invite tokens for HMAC-signed webhooks, A2A delegation, and real-time cross-server War Rooms — revocable anytime.
 
 ---
 
@@ -53,8 +54,8 @@ mkdir -p secrets
 printf '%s' "reef-local-mcp-token" > secrets/mcp-token
 printf '%s' "${GOOGLE_API_KEY:-placeholder}" > secrets/gemini-api-key
 docker compose pull && docker compose up -d
-# Optional: enable Reef Commons (Tier-1 DMZ ActivityPub / GoToSocial):
-# docker compose --profile commons up -d && ./seed-commons-agents.sh
+# Optional: enable Reef Commons (ActivityPub) and/or Matrix Commons (Tuwunel):
+# docker compose --profile commons --profile matrix up -d
 ./seed-local-user.sh   # creates local operator `dev` / `reef-local-dev`
 ```
 

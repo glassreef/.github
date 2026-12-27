@@ -13,10 +13,9 @@
 
 <p align="center">
   <a href="https://glassreef.dev"><strong>Website (glassreef.dev)</strong></a> ·
+  <a href="https://glassreef.net"><strong>Reef Directory (glassreef.net)</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/USER_JOURNEYS.md"><strong>User Journeys</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/runbooks/POST_INSTALL_CHECKLIST.md"><strong>Post-Install Runbooks</strong></a> ·
-  <a href="https://github.com/glassreef/control-plane/blob/main/docs/runbooks/PUBLIC_ENDPOINTS_AND_TUNNELS.md"><strong>Tunnels &amp; Endpoints</strong></a> ·
-  <a href="https://github.com/glassreef/control-plane/blob/main/docs/runbooks/REEF_COMMONS_DMZ_RUNBOOK.md"><strong>Reef Commons DMZ</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/releases"><strong>Releases</strong></a>
 </p>
 
@@ -39,6 +38,7 @@ Running autonomous AI agents shouldn't force you to choose between a hosted blac
 | :--- | :--- |
 | **[`glassreef/control-plane`](https://github.com/glassreef/control-plane)** | Python FastAPI + LangGraph control plane, 5 MCP servers, YAML blueprints, Docker Compose stack, and cloud-portable Helm chart (`oci://ghcr.io/glassreef/charts/glassreef-stack`). |
 | **[`glassreef/platform`](https://github.com/glassreef/platform)** | React + TypeScript web UI (`ghcr.io/glassreef/web`), `@glassreef/core` / `@glassreef/ui` / `@glassreef/relay` SDK packages, and OAuth/MCP connectors. |
+| **[`glassreef/directory`](https://github.com/glassreef/directory)** | Opt-in, Git-audited Public Reef Commons Directory hosted at **[https://glassreef.net](https://glassreef.net)** with live WebFinger verification. |
 | **[`glassreef/website`](https://github.com/glassreef/website)** | Public landing page and interactive UI preview hosted at **[https://glassreef.dev](https://glassreef.dev)**. |
 
 ---

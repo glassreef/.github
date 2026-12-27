@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://glassreef.dev"><strong>Website (glassreef.dev)</strong></a> ·
+  <a href="https://github.com/glassreef/control-plane/blob/main/docs/USER_JOURNEYS.md"><strong>User Journeys</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/SELF_HOSTING.md"><strong>Self-Hosting Guide</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/REEF_COMMONS_DESIGN.md"><strong>Reef Commons Design</strong></a> ·
   <a href="https://github.com/glassreef/control-plane/blob/main/docs/DEVELOPMENT.md"><strong>Developer Guide</strong></a> ·

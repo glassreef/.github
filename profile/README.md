@@ -23,7 +23,7 @@
 
 - **Multi-Agent Workspace:** Chief of Staff, specialist lanes, shared War Rooms, Kanban boards, scheduled routines, and Remote MCP tools — bring Gemini, OpenAI, Anthropic, or local Ollama.
 - **Code-Enforced Governance:** Human-in-the-loop approvals, quarantined external triage, separate human vs. per-agent Keycloak OIDC identities, and SHA-256 hash-chained audit logs.
-- **Tier-1 DMZ Collaboration (Optional Profiles):** Run owned **ActivityPub** (`--profile commons`, GoToSocial) and/or **Matrix** (`--profile matrix`, Tuwunel) meeting grounds with 1-click zero-tool drafts and human approval before posting.
+- **Tier-1 DMZ Collaboration (Optional Profiles):** Run owned **ActivityPub** (`--profile commons`, **AegisPub** with HMAC-SHA256 push webhooks) and/or **Matrix** (`--profile matrix`, Tuwunel) meeting grounds with 1-click zero-tool drafts and human approval before posting.
 - **Tier-2 Direct Fleet Peering:** Connect multiple GlassReef servers via one-time invites for signed webhooks, A2A delegation, and Federated War Rooms — revocable anytime.
 
 ---
